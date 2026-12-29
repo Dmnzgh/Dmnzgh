@@ -6,45 +6,45 @@
 ### 📻 Radio & RF
 
 **Listening** &nbsp;
-![Airband](./badges/airband.svg)
-![Shortwave](./badges/shortwave.svg)
-![Amateur radio](./badges/amateur-radio.svg)
+![Airband](./airband.svg)
+![Shortwave](./shortwave.svg)
+![Amateur radio](./amateur-radio.svg)
 
 **Signals** &nbsp;
-![SDR](./badges/sdr.svg)
-![DSP](./badges/dsp.svg)
-![Digital communications](./badges/digital-comms.svg)
+![SDR](./sdr.svg)
+![DSP](./dsp.svg)
+![Digital communications](./digital-comms.svg)
 
 ### 🔭 Exploring
 
 **LLM development** &nbsp;
-![Local inference](./badges/local-inference.svg)
-![Memory](./badges/memory.svg)
-![Group chat](./badges/group-chat.svg)
+![Local inference](./local-inference.svg)
+![Memory](./memory.svg)
+![Group chat](./group-chat.svg)
 
 **Electronics** &nbsp;
-![Microelectronics](./badges/microelectronics.svg)
-![EDA](./badges/eda.svg)
-![Circuit simulation](./badges/circuit-sim.svg)
+![Microelectronics](./microelectronics.svg)
+![EDA](./eda.svg)
+![Circuit simulation](./circuit-sim.svg)
 
 ### 🛠️ Languages & Tools
 
 **Languages** &nbsp;
-![Python](./badges/python.svg)
-![Kotlin](./badges/kotlin.svg)
-![C++](./badges/cpp.svg)
-![Java](./badges/java.svg)
-![JavaScript](./badges/javascript.svg)
+![Python](./python.svg)
+![Kotlin](./kotlin.svg)
+![C++](./cpp.svg)
+![Java](./java.svg)
+![JavaScript](./javascript.svg)
 
 **Development** &nbsp;
-![Git](./badges/git.svg)
-![GitHub](./badges/github.svg)
-![VS Code](./badges/vscode.svg)
-![PowerShell](./badges/powershell.svg)
-![FFmpeg](./badges/ffmpeg.svg)
+![Git](./git.svg)
+![GitHub](./github.svg)
+![VS Code](./vscode.svg)
+![PowerShell](./powershell.svg)
+![FFmpeg](./ffmpeg.svg)
 
 **Build & test** &nbsp;
-![Node.js](./badges/nodejs.svg)
-![npm](./badges/npm.svg)
-![pytest](./badges/pytest.svg)
-![GitHub Actions](./badges/github-actions.svg)
+![Node.js](./nodejs.svg)
+![npm](./npm.svg)
+![pytest](./pytest.svg)
+![GitHub Actions](./github-actions.svg)
